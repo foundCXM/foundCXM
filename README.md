@@ -33,20 +33,11 @@ const cam = {
 | The AI-native creative studio for health + wellness. Brand, website, photography, and content for founders who want to get found and get booked. | A cash-payment helper for people with intellectual and developmental disabilities. Built with my mom. MVP live, in testing. |
 | [cxmstudio.com](https://cxmstudio.com) | [ezia.app](https://ezia.app) |
 
-### Play lab: push through
+look at this game i made with pillowfort
 
 <div align="center">
 
-<a href="graphics/push-through.mp4"><img src="graphics/push-through.gif" width="300" alt="Push Through gameplay: coloured balls being pushed through glass tubes on a black background"></a>
-
-**p u s h &nbsp; t h r o u g h**
-
-A color sorting puzzle where every push moves the whole tube.<br>
-Push one ball in, another pops out. Sort each tube by color and finish holding the pearl.
-
-<a href="https://foundcxm.github.io/foundcxm/push-through/"><img src="https://img.shields.io/badge/%E2%96%B6%20Play%20it-000000?style=for-the-badge" alt="Play Push Through"></a>
-
-<sub>Designed by me, built with Google Pillowfort · <a href="graphics/push-through.mp4">watch with sound</a> · <a href="push-through">see the code</a></sub>
+<a href="https://foundcxm.github.io/foundCXM/push-through/"><img src="push-through/push-through.gif" width="300" alt="Push Through gameplay"></a>
 
 </div>
 
