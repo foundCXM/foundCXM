@@ -1,16 +1,10 @@
 <div align="center">
 
-```text
-. . . . . . . . . . . . . . . . . . . . . . . . . . . .
-- - - - - - - - - - - - - - - - - - - - - - - - - - - -
-```
+<img src="./header.svg" alt="cameron green. graphic design. ux. brand. web. photography." width="900">
 
-# cameron green.
-
-`graphic design. ux. brand. web. photography.`
+<a href="https://github.com/foundCXM"><img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=600&size=34&duration=2200&pause=900&color=111111&center=true&vCenter=true&width=720&height=64&lines=graphic+designer.;ux+designer.;brand.+web.+photography.;richmond%2C+va.+january+2027." alt="graphic designer. ux designer. brand. web. photography."></a>
 
 ```text
-richmond, va. january 2027.
 nc a&t '25. b.s. computer graphics. ux.
 ```
 
