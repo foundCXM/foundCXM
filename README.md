@@ -1,51 +1,91 @@
-![Cameron Green](https://capsule-render.vercel.app/api?type=waving&color=000000&height=200&section=header&text=Cameron%20Green&fontSize=64&fontColor=FF0000&animation=fadeIn)
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2500&pause=1200&color=FF0000&center=true&vCenter=true&width=700&lines=Cameron+Green;mind+body+soul+meets+tech;business+art+and+design;founder+%40+CXM+Studio;building+Ezia+with+my+mom;learning+cybersecurity+%2B+ethical+hacking)](https://git.io/typing-svg)
-
-[![Website](https://img.shields.io/badge/Website-cxmstudio.com-000000?style=for-the-badge&logo=googlechrome&logoColor=FF0000)](https://cxmstudio.com)
-[![Ezia](https://img.shields.io/badge/Ezia-ezia.app-00E5CC?style=for-the-badge)](https://ezia.app)
-[![X](https://img.shields.io/badge/X-%40foundcxm-000000?style=for-the-badge&logo=x&logoColor=FFFFFF)](https://x.com/foundcxm)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cameron%20Green-000000?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/cameron-gr33n)
-[![Instagram](https://img.shields.io/badge/Instagram-%40cxm.studio-000000?style=for-the-badge&logo=instagram&logoColor=FF0000)](https://www.instagram.com/cxm.studio/)
-
-</div>
-
-```js
-const cam = {
-  name: "Cameron Green",
-  goesBy: "Cam",
-  role: "Founder @ CXM Studio",
-  building: "Ezia — a cash-payment helper for people with IDD",
-  school: "NC A&T '25 — B.S. Computer Graphics, UX",
-  previously: "SSAI / NASA Goddard intern",
-  focus: ["brand", "web design", "photography", "AI-native workflows"],
-  learning: "cybersecurity + ethical hacking",
-  line: "mind body soul meets tech business art and design",
-};
+```text
+. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+- - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ```
 
-### What I'm building
+# cameron green.
 
-| **CXM STUDIO** | **EZIA** |
-| --- | --- |
-| The AI-native creative studio for health + wellness. Brand, website, photography, and content for founders who want to get found and get booked. | A cash-payment helper for people with intellectual and developmental disabilities. Built with my mom. MVP live, in testing. |
-| [cxmstudio.com](https://cxmstudio.com) | [ezia.app](https://ezia.app) |
+`graphic design. ux. brand. web. photography.`
 
-look at this game i made with pillowfort
+```text
+richmond, va. january 2027.
+nc a&t '25. b.s. computer graphics. ux.
+```
 
-<div align="center">
+[cxmstudio.com](https://cxmstudio.com) `-` [ezia.app](https://ezia.app) `-` [resume.](./RESUME.md) `-` [resume.pdf](./Cameron_Green_Resume.pdf)
 
-<a href="https://foundcxm.github.io/foundCXM/push-through/"><img src="push-through/push-through.gif" width="300" alt="Push Through gameplay"></a>
+```text
+- - - - - - - - - - - - - - - - - - - - - - - - - - - -
+. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+```
 
 </div>
 
-> [!NOTE]
-> **Learning cybersecurity + ethical hacking, self-taught.** I got curious about how things work under the hood, and now I spend my free time pulling systems apart to understand them. Some of it is just for fun. Some of it ends up in the things I build.
+### now.
+
+- founder. **cxm studio.** ai-native creative studio. beauty. health. wellness.
+- brand. website. photography. delivered in 3 business days.
+- cpto. **ezia.** shopping assistant for adults with idd. cash bills. tap or talk. mvp live. in testing.
+
+### before.
+
+- web design intern. **ssai / nasa goddard.** summer 2023.
+- it support. **nc a&t.** 2022 - 2024.
+
+### tools.
+
+```text
+figma. photoshop. illustrator. indesign. premiere pro.
+affinity. canva. base44. camera.
+```
+
+<details>
+<summary><code>projects. - click.</code></summary>
+
+<br>
+
+<!-- add projects here. one line each. name. what. link. -->
+
+- **project name.** what it is. [link.]()
+- **project name.** what it is. [link.]()
+- **project name.** what it is. [link.]()
+
+</details>
+
+<details>
+<summary><code>work. - click.</code></summary>
+
+<br>
+
+- **cxm studio.** founder. 2025 - present. [cxmstudio.com](https://cxmstudio.com)
+- **ezia.** cpto. mvp live. structured testing. [ezia.app](https://ezia.app)
+- **corey bynes / f4 movement.** client. site. ongoing.
+- **mordecai evans.** client. brochure. signage.
+
+</details>
+
+<details>
+<summary><code>elsewhere. - click.</code></summary>
+
+<br>
+
+- [cxmstudio.com](https://cxmstudio.com)
+- [instagram. @cxm.studio](https://www.instagram.com/cxm.studio/)
+- [x. @foundcxm](https://x.com/foundcxm)
+- [linkedin.](https://www.linkedin.com/in/cameron-gr33n)
+
+</details>
 
 <div align="center">
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=FF0000&height=120&section=footer)
+```text
+. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+- - - - - - - - - - - - - - - - - - - - - - - - - - - -
+mind. body. soul. meets. tech.
+- - - - - - - - - - - - - - - - - - - - - - - - - - - -
+. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+```
 
 </div>
