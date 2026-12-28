@@ -42,7 +42,7 @@ affinity. canva. base44. camera.
 
 <!-- add projects here. one line each. name. what. link. -->
 
-- **project name.** what it is. [link.]()
+- **jungle group class.** web. case study. client. [case study.pdf](./case-studies/CXM-case-study-Jungle-Group-Class.pdf)
 - **project name.** what it is. [link.]()
 - **project name.** what it is. [link.]()
 
