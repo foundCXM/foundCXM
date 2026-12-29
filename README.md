@@ -22,6 +22,9 @@ tech + art. motion + minimalism. black. white. grey. chrome.
 - **cxm studio.** ai-native creative studio for beauty, health + wellness. brand. website. photography. [cxmstudio.com](https://cxmstudio.com)
 - **jungle group class / f4 movement.** client web case study. [case study.pdf](./case-studies/CXM-case-study-Jungle-Group-Class.pdf)
 - **graphics.** graphic design pieces. [graphics folder](https://github.com/foundCXM/foundCXM/tree/main/graphics)
+- **bite of the bayou.** ui/ux design. [figma](https://www.figma.com/design/Smct1CZyXGBoTxm5YcHQXb/Bite-of-the-Bayou?m=auto&t=2jKrwIuadL6aaEOg-1)
+- **nest mate.** ui/ux design. [figma](https://www.figma.com/design/BU3KZJsdnBZkvF0Lvw20et/Nest-Mate?m=auto&t=2jKrwIuadL6aaEOg-1)
+- **hush.** ui/ux design. [figma](https://www.figma.com/design/Ivoo1drP0Mp3P18jmTH2id/HUSH?m=auto&t=2jKrwIuadL6aaEOg-1)
 
 <a id="tech-builds"></a>
 <div align="center"><img src="./section-tech.svg" alt="tech builds." width="900"></div>
