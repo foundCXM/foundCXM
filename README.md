@@ -2,7 +2,7 @@
 
 <img src="./header.svg" alt="cameron green. graphic design. ux. brand. web. photography." width="900">
 
-[resume](./RESUME.md) `-` [resume.pdf](./Cameron_Green_Resume.pdf) `-` [instagram](https://www.instagram.com/cxm.studio/) `-` [x](https://x.com/foundcxm) `-` [linkedin](https://www.linkedin.com/in/cameron-gr33n)
+[resume](./Cameron_Green_Resume.pdf) `-` [instagram](https://www.instagram.com/cxm.studio/) `-` [x](https://x.com/foundcxm) `-` [linkedin](https://www.linkedin.com/in/cameron-gr33n)
 
 <a href="https://github.com/foundCXM"><img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=600&size=34&duration=2200&pause=900&color=111111&center=true&vCenter=true&width=720&height=64&lines=graphic+designer.;ux+designer.;brand.+web.+photography.;tech+%2B+art.;richmond%2C+va.+january+2027." alt="graphic designer. ux designer. brand. web. photography. tech plus art."></a>
 
