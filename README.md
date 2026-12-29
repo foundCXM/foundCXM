@@ -17,6 +17,15 @@ nc a&t '25. b.s. computer graphics. ux.
 
 </div>
 
+
+### how my most used AI describes me: '23-year-old founder with real taste and drive, building CXM before she has the proof, income, or stability to match the ambition yet.'
+
+<div align="center">
+
+<img src="./chrome-ai.svg" alt="how my most used AI describes me: 23-year-old founder with real taste and drive, building CXM before she has the proof, income, or stability to match the ambition yet." width="900">
+
+</div>
+
 ### now.
 
 - founder. **cxm studio.** ai-native creative studio. beauty. health. wellness.
