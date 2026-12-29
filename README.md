@@ -7,104 +7,32 @@
 ```text
 nc a&t '25. b.s. computer graphics. ux.
 designer. founder. builder. photographer. idea machine.
-```
-
-[cxmstudio.com](https://cxmstudio.com) `-` [ezia.app](https://ezia.app) `-` [resume.](./RESUME.md) `-` [resume.pdf](./Cameron_Green_Resume.pdf)
-
-<img src="./divider.svg" alt="" width="900">
-
-</div>
-
-### how my most used ai describes me:
-
-<div align="center">
-
-<img src="./matte-black-box-v2.svg" alt="how my most used AI describes me: 23-year-old founder with real taste and drive, building CXM before she has the proof, income, or stability to match the ambition yet." width="900">
-
-</div>
-
-### the mix.
-
-```text
 tech + art. motion + minimalism. black. white. grey. chrome.
 ```
 
-| design | build | see | think |
-|---|---|---|---|
-| graphic design | brand + web | photography | business ideas |
-| ux | ai-native studio | visual direction | product concepts |
-| motion | client portals | taste | what if? |
-
-> music loading. learning guitar. samples will live here one day.
-
-### now.
-
-- founder. **cxm studio.** ai-native creative studio. beauty. health. wellness.
-- brand. website. photography. delivered in 3 business days.
-- cpto. **ezia.** shopping assistant for adults with idd. cash bills. tap or talk. mvp live. in testing.
-
-### before.
-
-- web design intern. **ssai / nasa goddard.** summer 2023.
-- it support. **nc a&t.** 2022 - 2024.
-
-### tools.
-
-```text
-figma. photoshop. illustrator. indesign. premiere pro.
-affinity. canva. base44. camera.
-```
-
-<details>
-<summary><code>projects. - click.</code></summary>
-
-<br>
-
-<!-- add projects here. one line each. name. what. link. -->
-
-- **jungle group class.** web. case study. client. [case study.pdf](./case-studies/CXM-case-study-Jungle-Group-Class.pdf)
-- **project name.** what it is. [link.]()
-- **project name.** what it is. [link.]()
-
-</details>
-
-<details>
-<summary><code>work. - click.</code></summary>
-
-<br>
-
-- **cxm studio.** founder. 2025 - present. [cxmstudio.com](https://cxmstudio.com)
-- **ezia.** cpto. mvp live. structured testing. [ezia.app](https://ezia.app)
-- **corey bynes / f4 movement.** client. site. ongoing.
-- **mordecai evans.** client. brochure. signage.
-
-</details>
-
-<details>
-<summary><code>elsewhere. - click.</code></summary>
-
-<br>
-
-- [cxmstudio.com](https://cxmstudio.com)
-- [instagram. @cxm.studio](https://www.instagram.com/cxm.studio/)
-- [x. @foundcxm](https://x.com/foundcxm)
-- [linkedin.](https://www.linkedin.com/in/cameron-gr33n)
-
-</details>
-
-<div align="center">
-
-<img src="./divider.svg" alt="" width="900">
-
-<img src="./notepad.svg" alt="what if? my brain never stops. business ideas notepad." width="900">
+[portfolio / design](#portfolio) `-` [tech builds](#tech-builds) `-` [what if?](#what-if) `-` [music](#music) `-` [work / roles](#work) `-` [resume / elsewhere](#elsewhere)
 
 </div>
 
-### what if? — living business ideas.
+<a id="portfolio"></a>
+<div align="center"><img src="./section-portfolio.svg" alt="portfolio / design." width="900"></div>
+
+- **cxm studio.** ai-native creative studio for beauty, health + wellness. brand. website. photography. [cxmstudio.com](https://cxmstudio.com)
+- **jungle group class / f4 movement.** client web case study. [case study.pdf](./case-studies/CXM-case-study-Jungle-Group-Class.pdf)
+- **graphics.** graphic design pieces. [graphics folder](https://github.com/foundCXM/foundCXM/tree/main/graphics)
+
+<a id="tech-builds"></a>
+<div align="center"><img src="./section-tech.svg" alt="tech builds." width="900"></div>
+
+- **ezia.** shopping assistant for adults with idd. cash bills. tap or talk. mvp live. in testing. [ezia.app](https://ezia.app)
+- **push through.** game i made with pillowfort. [play it](https://foundcxm.github.io/foundCXM/push-through/)
+
+<a id="what-if"></a>
+<div align="center"><img src="./notepad.svg" alt="what if? my brain never stops. business ideas notepad." width="900"></div>
 
 ```text
-not pitches. not finished companies. notes from a brain that never stops.
-new entries get added here.
+living business ideas. not pitches. not finished companies.
+notes from a brain that never stops. new entries get added here.
 ```
 
 #### 01. one home for ai add-ons.
@@ -114,6 +42,32 @@ new entries get added here.
 #### 02. clearview.
 
 > Every driver should be able to see what's around them, whatever their eyes, car or time of day. ClearView is a visibility package you check off when buying a car, and can also add to one you already own. It covers three problems: blind spots, harsh sun and vision needs. For blind spots, cameras and screens could make the thick front pillars appear see-through, something Continental has already presented as a concept. For golden hour, a visor could darken only where the sun hits, and Gentex is already working on see-through visors that dim electronically. For prescriptions, I'd change your idea, because a prescription windshield likely wouldn't work: the glass sits too far from your eyes, and passengers would look through your correction. Instead, partner with eye doctors and optical chains on affordable prescription driving glasses with anti-glare lenses, ordered right at checkout. The car could also save a driver profile with bigger text, higher contrast and seat and display positions that suit your vision. Your opening is bundling all of this into one affordable option for regular cars, not inventing every part. Start with an add-on kit for used cars, then take proof of demand to dealers and automakers. The goal is for seeing clearly to be as standard as a seatbelt.
+
+<a id="music"></a>
+<div align="center"><img src="./section-music.svg" alt="music." width="900"></div>
+
+```text
+music loading. learning guitar. samples will live here one day.
+```
+
+<a id="work"></a>
+<div align="center"><img src="./section-work.svg" alt="work / roles." width="900"></div>
+
+- **cxm studio.** founder. 2025 - present.
+- **ezia.** cpto + cofounder. mvp live. structured testing.
+
+<a id="ai"></a>
+<div align="center"><img src="./section-ai.svg" alt="how my most used ai describes me:" width="900"></div>
+
+<div align="center"><img src="./matte-black-box-v2.svg" alt="23-year-old founder with real taste and drive, building CXM before she has the proof, income, or stability to match the ambition yet." width="900"></div>
+
+<a id="elsewhere"></a>
+<div align="center"><img src="./section-elsewhere.svg" alt="resume / elsewhere." width="900"></div>
+
+- **resume.** [resume.md](./RESUME.md) `-` [resume.pdf](./Cameron_Green_Resume.pdf)
+- **instagram.** [@cxm.studio](https://www.instagram.com/cxm.studio/)
+- **x.** [@foundcxm](https://x.com/foundcxm)
+- **linkedin.** [cameron-gr33n](https://www.linkedin.com/in/cameron-gr33n)
 
 <div align="center">
 
