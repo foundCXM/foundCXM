@@ -22,7 +22,7 @@ nc a&t '25. b.s. computer graphics. ux.
 
 <div align="center">
 
-<img src="./chrome-ai.svg" alt="how my most used AI describes me: 23-year-old founder with real taste and drive, building CXM before she has the proof, income, or stability to match the ambition yet." width="900">
+<img src="./matte-black-box-v2.svg" alt="how my most used AI describes me: 23-year-old founder with real taste and drive, building CXM before she has the proof, income, or stability to match the ambition yet." width="900">
 
 </div>
 
