@@ -18,7 +18,7 @@ nc a&t '25. b.s. computer graphics. ux.
 </div>
 
 
-### how my most used AI describes me: '23-year-old founder with real taste and drive, building CXM before she has the proof, income, or stability to match the ambition yet.'
+### how my most used ai describes me:
 
 <div align="center">
 
