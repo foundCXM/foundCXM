@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="what if? my brain never stops. business ideas notepad.">
+<defs>
+<linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#f2f2f2"/><stop offset=".35" stop-color="#8a8a8a"/><stop offset=".55" stop-color="#e8e8e8"/><stop offset=".8" stop-color="#555"/><stop offset="1" stop-color="#cfcfcf"/>
+</linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fdfbf6"/><stop offset="1" stop-color="#f3efe4"/>
+</linearGradient>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect x="22" y="18" width="856" height="224" rx="18" fill="#000" opacity=".28" filter="url(#soft)"/>
+<rect x="14" y="10" width="872" height="232" rx="18" fill="url(#paper)" stroke="#111" stroke-width="2"/>
+<rect x="14" y="10" width="64" height="232" rx="18" fill="#111"/>
+<rect x="60" y="10" width="18" height="232" fill="#111"/>
+<g fill="none" stroke="url(#chrome)" stroke-width="5">
+<circle cx="46" cy="42" r="11"/><circle cx="46" cy="84" r="11"/><circle cx="46" cy="126" r="11"/><circle cx="46" cy="168" r="11"/><circle cx="46" cy="210" r="11"/>
+</g>
+<g stroke="#d8d2c2" stroke-width="2">
+<line x1="104" y1="72" x2="856" y2="72"/><line x1="104" y1="112" x2="856" y2="112"/><line x1="104" y1="152" x2="856" y2="152"/><line x1="104" y1="192" x2="856" y2="192"/><line x1="104" y1="224" x2="856" y2="224"/>
+</g>
+<line x1="118" y1="18" x2="118" y2="234" stroke="#111" stroke-width="1.5" stroke-dasharray="3 6" opacity=".45"/>
+<circle cx="820" cy="46" r="6" fill="#111"><animate attributeName="cy" values="50;36;50" dur="1.4s" repeatCount="indefinite"/></circle>
+<text x="140" y="66" font-family="Courier New,monospace" font-size="54" font-weight="bold" fill="#111">what if?</text>
+<text x="142" y="106" font-family="Courier New,monospace" font-size="22" letter-spacing="3" fill="#444">my brain never stops.</text>
+<text x="142" y="146" font-family="Courier New,monospace" font-size="19" fill="#111">01. one home for ai add-ons.</text>
+<text x="142" y="186" font-family="Courier New,monospace" font-size="19" fill="#111">02. clearview. seeing clearly, standard.</text>
+<text x="142" y="220" font-family="Courier New,monospace" font-size="16" fill="#777">living notes. new ideas get added here.</text>
+<path d="M610 222 L846 222" stroke="#111" stroke-width="3" stroke-dasharray="10 8"><animate attributeName="stroke-dashoffset" from="36" to="0" dur="1.8s" repeatCount="indefinite"/></path>
+</svg>
