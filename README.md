@@ -2,6 +2,8 @@
 
 <img src="./header.svg" alt="cameron green. graphic design. ux. brand. web. photography." width="900">
 
+[resume](./RESUME.md) `-` [resume.pdf](./Cameron_Green_Resume.pdf) `-` [instagram](https://www.instagram.com/cxm.studio/) `-` [x](https://x.com/foundcxm) `-` [linkedin](https://www.linkedin.com/in/cameron-gr33n)
+
 <a href="https://github.com/foundCXM"><img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=600&size=34&duration=2200&pause=900&color=111111&center=true&vCenter=true&width=720&height=64&lines=graphic+designer.;ux+designer.;brand.+web.+photography.;tech+%2B+art.;richmond%2C+va.+january+2027." alt="graphic designer. ux designer. brand. web. photography. tech plus art."></a>
 
 ```text
@@ -10,7 +12,7 @@ designer. founder. builder. photographer. idea machine.
 tech + art. motion + minimalism. black. white. grey. chrome.
 ```
 
-[portfolio / design](#portfolio) `-` [tech builds](#tech-builds) `-` [what if?](#what-if) `-` [music](#music) `-` [work / roles](#work) `-` [resume / elsewhere](#elsewhere)
+[portfolio / design](#portfolio) `-` [tech builds](#tech-builds) `-` [what if?](#what-if) `-` [music](#music) `-` [work / roles](#work)
 
 </div>
 
@@ -46,19 +48,6 @@ music loading. learning guitar. samples will live here one day.
 
 - **cxm studio.** founder. 2025 - present.
 - **ezia.** cpto + cofounder. mvp live. structured testing.
-
-<a id="ai"></a>
-<div align="center"><img src="./section-ai.svg" alt="how my most used ai describes me:" width="900"></div>
-
-<div align="center"><img src="./matte-black-box-v2.svg" alt="23-year-old founder with real taste and drive, building CXM before she has the proof, income, or stability to match the ambition yet." width="900"></div>
-
-<a id="elsewhere"></a>
-<div align="center"><img src="./section-elsewhere.svg" alt="resume / elsewhere." width="900"></div>
-
-- **resume.** [resume.md](./RESUME.md) `-` [resume.pdf](./Cameron_Green_Resume.pdf)
-- **instagram.** [@cxm.studio](https://www.instagram.com/cxm.studio/)
-- **x.** [@foundcxm](https://x.com/foundcxm)
-- **linkedin.** [cameron-gr33n](https://www.linkedin.com/in/cameron-gr33n)
 
 <div align="center">
 
