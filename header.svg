@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-label="CAMERON GREEN">
   <rect width="900" height="160" fill="#faf7f0"/>
-  <text x="430" y="102" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="bold" letter-spacing="2" fill="#111111">CAMERON GREEN</text>
-  <rect x="838" y="52" width="10" height="58" fill="#7f1d1d">
+  <text x="440" y="102" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="bold" letter-spacing="2" fill="#111111">CAMERON GREEN</text>
+  <rect x="722" y="52" width="10" height="58" fill="#7f1d1d">
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1s" repeatCount="indefinite"/>
   </rect>
 </svg>
