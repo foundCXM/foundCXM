@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.svg" alt="cameron green. graphic design. ux. brand. web. photography." width="900">
+<img src="./header-v2.svg" alt="cameron green." width="900">
 
 [resume](./Cameron_Green_Resume.pdf) · [instagram](https://www.instagram.com/cxm.studio/) · [x](https://x.com/foundcxm) · [linkedin](https://www.linkedin.com/in/cameron-gr33n)
 
